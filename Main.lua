@@ -1946,7 +1946,29 @@ end, "Utility", "Credits to the original maker!")
 FunctionManager:register("Fling GUI", function()
 	loadstring(game:HttpGet("https://pastebin.com/raw/VynRhxJV", true))()
 end, "Troll", "Credits to the original maker!")
+FunctionManager:register("delta", function()
+    local player = game.Players.LocalPlayer
+    local playerGui = player:WaitForChild("PlayerGui")
+    
+    local screen = Instance.new("ScreenGui")
+    screen.Name = "CoolkiddAlert"
+    screen.ResetOnSpawn = false
+    screen.Parent = playerGui
 
+    local text = Instance.new("TextLabel")
+    text.Parent = screen
+    text.Size = UDim2.new(1, 0, 0, 100)
+    text.Position = UDim2.new(0, 0, 0.5, -50)
+    text.BackgroundTransparency = 1
+    text.Text = "coolkidd is back"
+    text.TextColor3 = Color3.fromRGB(255, 0, 0)
+    text.Font = Enum.Font.SourceSansBold
+    text.TextScaled = true
+    text.TextStrokeTransparency = 0
+
+    task.wait(3)
+    screen:Destroy()
+end, "Troll", "Le message pour delta")
 
 
 --init
